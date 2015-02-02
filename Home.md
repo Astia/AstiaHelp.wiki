@@ -1,1 +1,1 @@
-Welcome to the AstiaHelp wiki!
+## Welcome to the AstiaHelp wiki!
