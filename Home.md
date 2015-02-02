@@ -1,1 +1,1 @@
-## Welcome to the AstiaHelp wiki!
+## 아스티아 도움말 메인 페이지입니다.
