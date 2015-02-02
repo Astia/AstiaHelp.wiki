@@ -1,1 +1,1 @@
-[홈페이지](https://astia.kr/)
+[홈페이지로 이동](https://astia.kr/)
